@@ -1,1 +1,1 @@
-    print (sla)
+list_sem_duplicates.sort(
